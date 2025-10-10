@@ -42,6 +42,7 @@ export const HeroSection = () => {
                 </div>
             </div>
         </div>
+        <div className="h-4 border-r border-l border-gallery"></div>
     </div>
   )
 }

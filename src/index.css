@@ -48,11 +48,13 @@ body {
 }
 
 .codeline {
+
   mask-image: linear-gradient(
     to right,
     hsla(0, 0%, 79%, 1) 53.47%,
     transparent 100%
   );
+  @apply text-cod-gray text-[0.75rem] leading-4
 }
 
 .triangleGradient {
