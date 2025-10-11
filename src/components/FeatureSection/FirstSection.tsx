@@ -1,3 +1,4 @@
+import TriangleIcon from "../Icon/TriangleIcon"
 
 
 export const FirstSection = () => {
@@ -30,12 +31,67 @@ export const FirstSection = () => {
                             <div className="bg-[#00000014] h-2 w-2 rounded-full"></div>
                             <div className="bg-[#00000014] h-2 w-2 rounded-full"></div>
                         </div>
-                    <div className="flex flex-col gap-1">
-                        <div className="codeline"> ~ vercel-site/ </div>
-
+                        <div className="flex flex-col gap-1">
+                            <div className="codeline">
+                                <span>~ vercel-site/ </span> git push
+                            </div>
+                            <div className="codeline">Enumerating objects: 1, done.</div>
+                            <div className="codeline">Counting objects: 100% (1/1), done.</div>
+                            <div className="codeline">Writing objects: 100% (1/1), 72 bytes, done.</div>
+                            <div className="codeline">Total 1 (delta 0), reused 0 (delta 0).</div>
+                            <div className="codeline">To github.com:vercel/vercel-site.git</div>
+                        </div>
                     </div>
+
+                    <div className="bg-white rounded-xl h-[180px] -mt[29px] pt-2 overflow-hidden p-3 self-end z-10 relative -top-[30px]">
+                        <div className="flex items-center mb-3 relative">
+                            <div className="flex gap-1.5">
+                                <div className="w-2 h-2 rounded-full bg-[#fc0135]"></div>
+                                <div className="w-2 h-2 rounded-full bg-[#48aeff]"></div>
+                                <div className="w-2 h-2 rounded-full bg-[#00e3c4]"></div>
+                            </div>
+
+                            <div className="flex items-center gap-1 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                                <img src="./lock.svg" alt="lock" />
+                                <div className="text-[#666666] text-[.75rem]">vercel.com</div>
+                            </div>
+                        </div>
+
+                        <div className="relative">
+                            <span className="textShadow absolute top-[16%] left-[5%] text-4xl font-semibold leading-[.83] -tracking-[0.075em] text-white">
+                                What will you ship?
+                            </span>
+                            <TriangleIcon />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div className="flex-1 flex flex-col gap-12 p-12">
+                <div className="flex flex-col self-start gap-4">
+                    <div className="flex items-center gap-2">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            height={16}
+                            width={16}
+                            aria-hidden="true"
+                            className="text-dove-gray"
+                        >
+                            <use href="/message.svg#message"></use>
+                        </svg>
+                        <h2 className="text-dove-gray text-base">Collaborative Pre-production</h2>
                     </div>
 
+                    <div className="text-dove-gray text-2xl leading-8 tracking-[-.96px] text-balance">
+                        <strong className="text-cod-gray font-semibold">Every developer is remarkable.</strong>
+                        <p className="inline pl-1">Chat with your team on real, produnction-grade UI, not just design.</p>
+                    </div>
+                </div>
+
+                <div className="">
+                    <div className="leading-5 text-sm w-[205px]  p-2 rounded-xl text-cod-gray bg-white border border-gallery codeShadow">
+                        Swapped out the <button className="bg-[#00000014] text-[13px] cursor-pointer rounded-sm pl-0.5 pr-0.5">button</button> for some varients we need.
+                    </div>
                 </div>
             </div>
         </section>
