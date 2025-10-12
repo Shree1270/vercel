@@ -3,7 +3,7 @@ import { navbarItems, vercelIconLink } from "../constants"
 
 export const NavBar = () => {
   return (
-    <nav className="flex justify-between items-center px-9 pt-4 w-full ">
+    <nav className="flex justify-between items-center px-9 pt-4 w-full">
         <div className="flex gap-8">
             <img src={vercelIconLink} alt="vercel-icon" width={90} height={18} />
             <ul className="flex">

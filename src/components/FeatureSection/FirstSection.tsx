@@ -67,7 +67,7 @@ export const FirstSection = () => {
                 </div>
             </div>
 
-            <div className="flex-1 flex flex-col gap-12 p-12">
+            <div className="flex-1 flex flex-col gap-6 p-12">
                 <div className="flex flex-col self-start gap-4">
                     <div className="flex items-center gap-2">
                         <svg
@@ -91,6 +91,44 @@ export const FirstSection = () => {
                 <div className="">
                     <div className="leading-5 text-sm w-[205px]  p-2 rounded-xl text-cod-gray bg-white border border-gallery codeShadow">
                         Swapped out the <button className="bg-[#00000014] text-[13px] cursor-pointer rounded-sm pl-0.5 pr-0.5">button</button> for some varients we need.
+                    </div>
+                </div>
+
+                <div className="ml-auto relative">
+                    <div className="codeShadow p-3 leading-5 text-sm rounded-xl bg-clip-padding text-cod-gray bg-white border border-[#00000014]">
+                        <div className="absolute -left-9 top-0">
+                            <div className="cursorDropShadow">
+                                <img src="./cursor-blue.svg" />
+                            </div>
+                            <div className="bg-[#48aeff] h-5 text-[#fafafa] rounded-md items-center pr-1 pl-1 text-[11px] font-medium leading-4 flex absolute top-4 right-4">
+                                Pranathi
+                            </div>
+                        </div>
+                        How about this insted?
+                    </div>
+                </div>
+
+                <div className="w-fit relative">
+                    <div className="codeShadow  p-3 rounded-xl text-sm leading-5 bg-clip-padding text-cod-gray bg-white border border-[#00000014]">
+                        I like it. Does this work with<span className="block"></span> the brand tweaks <strong className="text-sm ">@mamuso?</strong>
+                        <div className="absolute -right-12 bottom-4">
+                            <div className="cursorDropShadow">
+                                <img src="./cursor-red.svg" />
+                            </div>
+                            <div className="bg-[#fc0135] h-5 text-[#fafafa] rounded-md items-center pr-1 pl-1 text-[11px] font-medium leading-4 flex absolute top-4 left-4">
+                                Rauno
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="w-fit ml-auto relative">
+                    <div className="codeShadow p-3 rounded-xl leading-5 text-sm text-cod-gray bg-white border border-[#00000014]">
+                        This looks greate! 
+
+                    </div>
+                    <div className="absolute -right-8 bottom-0">
+                    <img src="./cursor-aqua.svg" />
                     </div>
                 </div>
             </div>
