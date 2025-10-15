@@ -20,7 +20,7 @@ export const ThirdSection = () => {
 
         <div className="text-dove-gray text-balance text-2xl leading-8 tracking-[.96px] font-medium">
           <strong className="text-cod-gray font-semibold">Deploy AI in seconds.</strong>
-          <p className="inline">Access all <span className="block"></span> major models through a single, unified <span className="block"></span> interface and shared AI credit wallet.</p>
+          <p className="inline"> Access all <span className="block"></span> major models through a single, unified <span className="inline"></span> interface and shared AI credit wallet.</p>
         </div>
 
         <div >
@@ -46,7 +46,7 @@ export const ThirdSection = () => {
 
         <div className="text-dove-gray text-2xl text-balance leading-8 tracking-[.96px] font-medium mb-5">
           <strong className="text-cod-gray">Go ahead, deploy on Friday. </strong>
-          <p>Safely <span className="block"></span> manage releases with automated <span className="block"></span> deployments and instant rollbacks.</p>
+          <p className="inline">Safely <span className="block"></span> manage releases with automated <span className="block"></span> deployments and instant rollbacks.</p>
         </div>
 
         <div className="bg-white flex justify-between w-fit gap-6 rollbacksShadow border border-[#00000014] rounded-xl p-3">

@@ -1,4 +1,6 @@
+import { FifthSection } from "./FifthSection"
 import { FirstSection } from "./FirstSection"
+import { FourthSection } from "./FourthSection"
 import { SecondSection } from "./SecondSection"
 import { ThirdSection } from "./ThirdSection"
 
@@ -9,6 +11,8 @@ export const FeatureSection = () => {
         <FirstSection />
         <SecondSection/>
         <ThirdSection />
+        <FourthSection />
+        <FifthSection />
     </div>
   )
 }
