@@ -49,7 +49,7 @@ const companies = [
 
 const socials = [
     {label:"GitHub", icon:"/social-icons/github.svg"},
-    {label:"LinkedIn", icon:"/socail-icons/linkedin.svg"},
+    {label:"LinkedIn", icon:"/social-icons/linkedin.svg"},
     {label:"Twitter", icon:"/social-icons/twitter.svg"},
     {label:"YouTube", icon:"/social-icons/youtube.svg"}
 ];
